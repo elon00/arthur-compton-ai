@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms arthur_compton_ai_curve_price_nonzero
+#print axioms arthur_compton_ai_unauthorized_disburse_rejected
+#print axioms arthur_compton_ai_over_reserve_disburse_rejected
+#print axioms arthur_compton_ai_disburse_conserves_reserve
+end LeanVerify
